@@ -1,4 +1,4 @@
-import { Badge, Box, Button, Group, Paper, Stack, Text, ThemeIcon, Title } from '@mantine/core';
+import { Badge, Box, Button, Group, Paper, ScrollArea, Text, ThemeIcon, Title } from '@mantine/core';
 import {
   Bot,
   ChevronDown,
@@ -47,13 +47,16 @@ export function Controller() {
             />
           </Paper>
 
-          <Box
-            component="section"
+          <ScrollArea
+            role="region"
             id="camera-movement"
             aria-labelledby="movement-title"
             className={classes.movement}
+            classNames={{ content: classes.movementContent }}
+            scrollbars="y"
+            type="auto"
           >
-            <Stack align="center" gap={6}>
+            <Box className={classes.movementLayout}>
               <Title id="movement-title" order={2} size="h6">
                 Pan / tilt
               </Title>
@@ -65,8 +68,8 @@ export function Controller() {
                 <span className={classes.thumb} />
               </Box>
               <Text size="xs">Drag to look around</Text>
-            </Stack>
-          </Box>
+            </Box>
+          </ScrollArea>
 
           <Box role="group" aria-label="Check-in controls" className={classes.controls}>
             <Button
