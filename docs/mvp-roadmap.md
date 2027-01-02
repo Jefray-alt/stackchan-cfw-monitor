@@ -8,7 +8,7 @@ Track development feature by feature. Use **Not started**, **In progress**, or *
 
 | Feature | Status | Completion check |
 | --- | --- | --- |
-| Monitor firmware | Not started | Install the custom firmware on StackChan and boot into monitor standby. |
+| Monitor firmware | Developed | Install the custom firmware on StackChan and boot into monitor standby. |
 | Portable Wi-Fi setup | Not started | Join a compatible 2.4 GHz network and use local setup to switch to another network or hotspot without reflashing. StackChan reconnects to its saved Wi-Fi after a restart. |
 | On-device Tailscale | Not started | First test MicroLink on the StackChan. Enroll it once, then reach the same tailnet identity from a controller device after moving the robot between two independent Wi-Fi networks and after a restart. Verify direct and relayed connectivity. [MicroLink](https://github.com/CamM2325/microlink) |
 | Private Tailscale access | Not started | The owner can open the private HTTPS monitor in a compatible browser and grant access to the device microphone. Verify that media and control connections stay on the tailnet, including when the robot changes Wi-Fi. Keep Funnel and router port forwarding disabled. [Tailscale Serve](https://tailscale.com/docs/features/tailscale-serve) |
