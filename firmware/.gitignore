@@ -1,0 +1,7 @@
+/.pio/
+/.vscode/c_cpp_properties.json
+/.vscode/extensions.json
+/.vscode/launch.json
+/managed_components/
+/sdkconfig.stackchan
+/sdkconfig.stackchan.old
